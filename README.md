@@ -6,7 +6,7 @@ Corso quinquennale di fisica per il liceo scientifico con dispense, esperienze d
 
 Il percorso prende avvio dalla misura e dall’osservazione dei fenomeni. Attraverso esperimenti, grafici e modelli si passa dalla meccanica alla termodinamica, dalle onde all’elettromagnetismo e alla fisica moderna.
 
-[**Scarica la raccolta completa di Fisica (ZIP, 93 MB)**](https://github.com/marcocalo99/Fisica-Liceo-Scientifico-Studenti-Studenti/releases/download/v1.0/Fisica_Liceo_Scientifico_v1.0.zip)
+[**Scarica la raccolta completa di Fisica (ZIP, 93 MB)**](https://github.com/marcocalo99/Fisica-Liceo-Scientifico-Studenti/releases/download/v1.0/Fisica_Liceo_Scientifico_v1.0.zip)
 
 ## Download per classe
 
